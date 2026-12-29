@@ -1,0 +1,107 @@
+# Keys, wallets and anything holding a credential
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pem
+*.pfx
+.bittensor/
+.hf_token
+.huggingface/
+.local/
+coldkey*
+hotkey*
+wallets/
+
+# A validator's local state
+.invoera/
+state.json
+
+# Datasets, exams and pools (never part of the repo)
+/data/
+/datasets/
+/exams/
+/invoera-datasets/
+/models/
+/pools/
+
+# Training output
+*-checkpoints/
+/adapter-checkpoints/
+/adapter-pages/
+/adapter/
+checkpoint-*/
+outputs/
+runs/
+wandb/
+
+# Weights in any format
+*.bin
+*.ckpt
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Downloaded model caches
+.cache/
+hf_cache/
+
+# Results of local runs (they may hold per-case results)
+fake-chain*.json
+fake_chain*.json
+latency*.json
+local-hub/
+local_hub/
+predictions/
+report*.json
+
+# Python builds and environments
+*$py.class
+*.egg
+*.egg-info/
+*.py[cod]
+*.so
+.eggs/
+.python-version
+.venv-*/
+.venv/
+__pycache__/
+build/
+dist/
+env/
+pip-wheel-metadata/
+venv-*/
+venv/
+wheels/
+
+# Test and tool caches
+.coverage
+.coverage.*
+.hypothesis/
+.ipynb_checkpoints/
+.mypy_cache/
+.nox/
+.pyre/
+.pytest_cache/
+.pytype/
+.ruff_cache/
+.tox/
+coverage.xml
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Editors and operating systems
+*.swo
+*.swp
+*~
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,13 @@
+# The baseline panel's own environment, the pool's (where the panel's answer files are made), not the validator's:
+# a validator re-scores the stored panel files by their hashes and never runs the panel. It holds what the panel
+# needs (invoera.baselines: numpy, and LightGBM through its scikit-learn API for T3-gbt and B3), nothing else.
+# The panel's answers are byte-identical on a re-run only under the same versions: nothing checks the installed
+# versions, so install from panel.lock.
+# panel.lock's hashes were taken from a local package cache (uv's), not fetched from the index: check them against
+# the index when the pool machine is installed.
+# Regenerate from requirements/:
+#   uv pip compile panel.in --generate-hashes --python-version 3.12 --python-platform x86_64-manylinux_2_28 -o panel.lock
+# and put the three comment lines back on top of panel.lock.
+numpy==2.5.5
+lightgbm==4.7.0
+scikit-learn==1.10.0

@@ -1,0 +1,2651 @@
+{
+ "format": "invoera-status-v2",
+ "about": "Test vectors for the version 2 status heartbeat (invoera/status.py). The keys are the public development keys: Alice the validator's hotkey, Bob a status key of its own, Charlie and Dave miners. The signature is sr25519 by body.signer over the bytes message_hex. netuid 255 is a placeholder.",
+ "prefix": "invoera-status-v2:",
+ "card": {
+  "contract": "contract-v2.0",
+  "decimals": 3,
+  "netuid": 255,
+  "network": "finney",
+  "tracks": [
+   "T1",
+   "T2",
+   "T3",
+   "T4"
+  ]
+ },
+ "window_weeks": 2,
+ "held_until_close": {
+  "v": 2,
+  "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+  "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+  "ts": 1798459200,
+  "round": 2973,
+  "state": "evaluating",
+  "version": "0.3.0",
+  "contract": "contract-v2.0",
+  "decimals": 3,
+  "netuid": 255,
+  "network": "finney",
+  "job": {
+   "kind": "exam",
+   "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+   "done_permille": 770,
+   "started_at": 1798458600,
+   "eta_at": 1798459380,
+   "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+   "committed_block": 4200000,
+   "event": 3
+  },
+  "last_result": {
+   "round": 2973,
+   "kind": "exam",
+   "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+   "set": "exam",
+   "full": true,
+   "ok": true,
+   "finished_at": 1798458300,
+   "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+   "committed_block": 4199000,
+   "event": 0,
+   "tracks": {
+    "T1": null,
+    "T2": null,
+    "T3": null,
+    "T4": null
+   }
+  },
+  "settled": {
+   "round": 2972,
+   "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+   "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+  }
+ },
+ "messages": [
+  {
+   "name": "signer is the hotkey",
+   "signer_is_hotkey": true,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   },
+   "canonical": "{\"contract\":\"contract-v2.0\",\"decimals\":3,\"hotkey\":\"5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY\",\"job\":{\"committed_block\":4200000,\"done_permille\":770,\"eta_at\":1798459380,\"event\":3,\"kind\":\"exam\",\"miner\":\"5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y\",\"pack\":\"b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a\",\"started_at\":1798458600},\"last_result\":{\"committed_block\":4199000,\"event\":0,\"finished_at\":1798458300,\"full\":true,\"kind\":\"exam\",\"miner\":\"5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy\",\"ok\":true,\"pack\":\"a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b\",\"round\":2973,\"set\":\"exam\",\"tracks\":{\"T1\":124,\"T2\":-2,\"T3\":null,\"T4\":-1000000}},\"netuid\":255,\"network\":\"finney\",\"round\":2973,\"settled\":{\"record_sha256\":\"9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f\",\"round\":2972,\"scores_sha256\":\"0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083\"},\"signer\":\"5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY\",\"state\":\"evaluating\",\"ts\":1798459200,\"v\":2,\"version\":\"0.3.0\"}",
+   "message_hex": "696e766f6572612d7374617475732d76323a7b22636f6e7472616374223a22636f6e74726163742d76322e30222c22646563696d616c73223a332c22686f746b6579223a223547727776614546357a58623236467a397263517044575335374374455248704e6568584350634e6f48474b75745159222c226a6f62223a7b22636f6d6d69747465645f626c6f636b223a343230303030302c22646f6e655f7065726d696c6c65223a3737302c226574615f6174223a313739383435393338302c226576656e74223a332c226b696e64223a226578616d222c226d696e6572223a2235464c53696743394847524b566842394669456f3459336b6f50734e6d426d4c4a62705867326d703168586353353959222c227061636b223a2262326132353339383235613766343233316134303536393831323430343163376662353831343561313337343438303135353331663333346433666532333561222c22737461727465645f6174223a313739383435383630307d2c226c6173745f726573756c74223a7b22636f6d6d69747465645f626c6f636b223a343139393030302c226576656e74223a302c2266696e69736865645f6174223a313739383435383330302c2266756c6c223a747275652c226b696e64223a226578616d222c226d696e6572223a22354441416e726a375648547a6e6e32415742656d4d757942775a577336464e466a64795658556559756d335054584679222c226f6b223a747275652c227061636b223a2261353332656633643433336631333535313038343437333161353431383562663763313430343231383936353034613133323466376135323839333532613262222c22726f756e64223a323937332c22736574223a226578616d222c22747261636b73223a7b225431223a3132342c225432223a2d322c225433223a6e756c6c2c225434223a2d313030303030307d7d2c226e6574756964223a3235352c226e6574776f726b223a2266696e6e6579222c22726f756e64223a323937332c22736574746c6564223a7b227265636f72645f736861323536223a2239633164323665616566336434663937333438636534656138393564373637366162326262323632326366353437376630383532653966663638346535343066222c22726f756e64223a323937322c2273636f7265735f736861323536223a2230623031396266303039626631303461376561363066633161306336363061333338633932666264336461346163333737313836373137393165386234303833227d2c227369676e6572223a223547727776614546357a58623236467a397263517044575335374374455248704e6568584350634e6f48474b75745159222c227374617465223a226576616c756174696e67222c227473223a313739383435393230302c2276223a322c2276657273696f6e223a22302e332e30227d",
+   "message_sha256": "73c5106444f09f88c61742039fbd4b299394cb20fa99dd395b462dbcae6e8873"
+  },
+  {
+   "name": "a status key signs for the hotkey",
+   "signer_is_hotkey": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+    "ts": 1798459230,
+    "round": 2973,
+    "state": "idle",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "set": "exam",
+     "full": false,
+     "ok": false,
+     "finished_at": 1798459220,
+     "refused": "copy",
+     "copy_of": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3,
+     "tracks": {
+      "T1": null,
+      "T2": null,
+      "T3": null,
+      "T4": null
+     }
+    }
+   },
+   "canonical": "{\"contract\":\"contract-v2.0\",\"decimals\":3,\"hotkey\":\"5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY\",\"last_result\":{\"committed_block\":4200000,\"copy_of\":\"5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy\",\"event\":3,\"finished_at\":1798459220,\"full\":false,\"kind\":\"exam\",\"miner\":\"5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y\",\"ok\":false,\"pack\":\"b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a\",\"refused\":\"copy\",\"round\":2973,\"set\":\"exam\",\"tracks\":{\"T1\":null,\"T2\":null,\"T3\":null,\"T4\":null}},\"netuid\":255,\"network\":\"finney\",\"round\":2973,\"signer\":\"5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty\",\"state\":\"idle\",\"ts\":1798459230,\"v\":2,\"version\":\"0.3.0\"}",
+   "message_hex": "696e766f6572612d7374617475732d76323a7b22636f6e7472616374223a22636f6e74726163742d76322e30222c22646563696d616c73223a332c22686f746b6579223a223547727776614546357a58623236467a397263517044575335374374455248704e6568584350634e6f48474b75745159222c226c6173745f726573756c74223a7b22636f6d6d69747465645f626c6f636b223a343230303030302c22636f70795f6f66223a22354441416e726a375648547a6e6e32415742656d4d757942775a577336464e466a64795658556559756d335054584679222c226576656e74223a332c2266696e69736865645f6174223a313739383435393232302c2266756c6c223a66616c73652c226b696e64223a226578616d222c226d696e6572223a2235464c53696743394847524b566842394669456f3459336b6f50734e6d426d4c4a62705867326d703168586353353959222c226f6b223a66616c73652c227061636b223a2262326132353339383235613766343233316134303536393831323430343163376662353831343561313337343438303135353331663333346433666532333561222c2272656675736564223a22636f7079222c22726f756e64223a323937332c22736574223a226578616d222c22747261636b73223a7b225431223a6e756c6c2c225432223a6e756c6c2c225433223a6e756c6c2c225434223a6e756c6c7d7d2c226e6574756964223a3235352c226e6574776f726b223a2266696e6e6579222c22726f756e64223a323937332c227369676e6572223a223546486e655734367847586773356d5569766555347362547947427a6d73745573705a43393255686a4a4d3639347479222c227374617465223a2269646c65222c227473223a313739383435393233302c2276223a322c2276657273696f6e223a22302e332e30227d",
+   "message_sha256": "fe6a70816b2063534e09791b16b52d350094411fde2f0123bdef9f45a3263801"
+  }
+ ],
+ "track_value": [
+  {
+   "skill_micro": 123456,
+   "decimals": 3,
+   "value": 123
+  },
+  {
+   "skill_micro": 123500,
+   "decimals": 3,
+   "value": 124
+  },
+  {
+   "skill_micro": 122500,
+   "decimals": 3,
+   "value": 122
+  },
+  {
+   "skill_micro": -1500,
+   "decimals": 3,
+   "value": -2
+  },
+  {
+   "skill_micro": -2500,
+   "decimals": 3,
+   "value": -2
+  },
+  {
+   "skill_micro": 1000000,
+   "decimals": 3,
+   "value": 1000
+  },
+  {
+   "skill_micro": -999999999,
+   "decimals": 3,
+   "value": -1000000
+  },
+  {
+   "skill_micro": -1000000000,
+   "decimals": 3,
+   "value": -1000000
+  },
+  {
+   "skill_micro": -2000000000,
+   "decimals": 2,
+   "value": -100000
+  },
+  {
+   "skill_micro": 0,
+   "decimals": 0,
+   "value": 0
+  },
+  {
+   "skill_micro": 500000,
+   "decimals": 0,
+   "value": 0
+  },
+  {
+   "skill_micro": -500000,
+   "decimals": 0,
+   "value": 0
+  },
+  {
+   "skill_micro": -1500000,
+   "decimals": 0,
+   "value": -2
+  },
+  {
+   "skill_micro": 123456,
+   "decimals": 6,
+   "value": 123456
+  },
+  {
+   "skill_micro": -7,
+   "decimals": 5,
+   "value": -1
+  }
+ ],
+ "done_permille": [
+  {
+   "done": 0,
+   "total": 9,
+   "value": 0
+  },
+  {
+   "done": 7,
+   "total": 9,
+   "value": 770
+  },
+  {
+   "done": 1,
+   "total": 1000,
+   "value": 0
+  },
+  {
+   "done": 9,
+   "total": 1000,
+   "value": 0
+  },
+  {
+   "done": 10,
+   "total": 1000,
+   "value": 10
+  },
+  {
+   "done": 999,
+   "total": 1000,
+   "value": 990
+  },
+  {
+   "done": 1000,
+   "total": 1000,
+   "value": 1000
+  },
+  {
+   "done": 5,
+   "total": 0,
+   "value": 0
+  },
+  {
+   "done": 12,
+   "total": 10,
+   "value": 1000
+  }
+ ],
+ "refused_400": [
+  {
+   "why": "a field of version 1",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    },
+    "paid_today": {}
+   }
+  },
+  {
+   "why": "no signer",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a signer that is not an address",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "validator",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a hotkey whose checksum fails",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQZ",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a byte that is not ASCII",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "fi\u00f1ney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "an unknown state",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "sleeping",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a version that is not X.Y.Z",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a round past 10^6",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 1000001,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "decimals past 6",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 7,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a netuid past 65535",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 65536,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "done_permille not a multiple of 10",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 775,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "done_permille past 1000",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 1010,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a job of the exam that names no pack",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a pack that is not lower-case sha-256 hex",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "B2A2539825A7F4231A405698124041C7FB58145A137448015531F334D3FE235A",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a baseline job that names a miner",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "baseline",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 0,
+     "started_at": 1798459200,
+     "eta_at": null
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a baseline job that names a pack",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "baseline",
+     "miner": null,
+     "done_permille": 0,
+     "started_at": 1798459200,
+     "eta_at": null,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a baseline result that names a pack",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "baseline",
+     "miner": null,
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798459140,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a"
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a baseline result that carries tracks",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "baseline",
+     "miner": null,
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798459140,
+     "tracks": {
+      "T1": 1
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a confirmation's result",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "confirm",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "an exam result without tracks",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a track above a skill of 1",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 1001,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a track below the floor",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000001
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a track that is not a track",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000,
+      "T5": 0
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a track given as a string",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": "124",
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "full given as a number",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": 1,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "copy_of without a refused copy",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+    "ts": 1798459230,
+    "round": 2973,
+    "state": "idle",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "set": "exam",
+     "full": false,
+     "ok": false,
+     "finished_at": 1798459220,
+     "refused": "failed",
+     "copy_of": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3,
+     "tracks": {
+      "T1": null,
+      "T2": null,
+      "T3": null,
+      "T4": null
+     }
+    }
+   }
+  },
+  {
+   "why": "an unknown refusal",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+    "ts": 1798459230,
+    "round": 2973,
+    "state": "idle",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "set": "exam",
+     "full": false,
+     "ok": false,
+     "finished_at": 1798459220,
+     "refused": "late",
+     "copy_of": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3,
+     "tracks": {
+      "T1": null,
+      "T2": null,
+      "T3": null,
+      "T4": null
+     }
+    }
+   }
+  },
+  {
+   "why": "settled hashes in upper case",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0B019BF009BF104A7EA60FC1A0C660A338C92FBD3DA4AC37718671791E8B4083"
+    }
+   }
+  },
+  {
+   "why": "settled with another field",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083",
+     "week": 2972
+    }
+   }
+  },
+  {
+   "why": "settled without its record",
+   "needs_card": false,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "another contract than the card's",
+   "needs_card": true,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.1",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "other decimals than the card's",
+   "needs_card": true,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 4,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "another subnet than the card's",
+   "needs_card": true,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 254,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "another network than the card's",
+   "needs_card": true,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "test",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "an exam result missing a track of the card",
+   "needs_card": true,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  }
+ ],
+ "refused_by_the_service": [
+  {
+   "why": "ts more than the allowed skew from the service's clock",
+   "status": 409,
+   "conflict": null,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798455600,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a round outside the open week back to the open week minus 2",
+   "status": 409,
+   "conflict": {
+    "code": "round-window",
+    "round": 2970
+   },
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2970,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a last_result round outside the window",
+   "status": 409,
+   "conflict": {
+    "code": "round-window",
+    "round": 2970
+   },
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2970,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "other settled hashes for a week this hotkey already reported (stored: the vector's own)",
+   "status": 409,
+   "conflict": {
+    "code": "settled-reported",
+    "round": 2972
+   },
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f"
+    }
+   }
+  },
+  {
+   "why": "an exam result whose round is not the week of its pack's committed_block (on the service's chain block 4,199,000 is in week 2973)",
+   "status": 409,
+   "conflict": {
+    "code": "result-week",
+    "round": 2972
+   },
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2972,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "an exam result whose committed_block is past the service's head (not wrong, only early: retried, kept)",
+   "status": 503,
+   "conflict": null,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 9999999,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a signature that is not the signer's",
+   "status": 401,
+   "conflict": null,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a signer other than the hotkey that the service's own settings do not pair with it",
+   "status": 403,
+   "conflict": null,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+    "ts": 1798459230,
+    "round": 2973,
+    "state": "idle",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "set": "exam",
+     "full": false,
+     "ok": false,
+     "finished_at": 1798459220,
+     "refused": "copy",
+     "copy_of": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3,
+     "tracks": {
+      "T1": null,
+      "T2": null,
+      "T3": null,
+      "T4": null
+     }
+    }
+   }
+  },
+  {
+   "why": "a hotkey without a validator permit on the subnet",
+   "status": 403,
+   "conflict": null,
+   "body": {
+    "v": 2,
+    "hotkey": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+    "signer": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "the chain cannot be read",
+   "status": 503,
+   "conflict": null,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 255,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  },
+  {
+   "why": "a netuid and network that are not the service's own",
+   "status": 400,
+   "conflict": null,
+   "body": {
+    "v": 2,
+    "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "ts": 1798459200,
+    "round": 2973,
+    "state": "evaluating",
+    "version": "0.3.0",
+    "contract": "contract-v2.0",
+    "decimals": 3,
+    "netuid": 254,
+    "network": "finney",
+    "job": {
+     "kind": "exam",
+     "miner": "5FLSigC9HGRKVhB9FiEo4Y3koPsNmBmLJbpXg2mp1hXcS59Y",
+     "done_permille": 770,
+     "started_at": 1798458600,
+     "eta_at": 1798459380,
+     "pack": "b2a2539825a7f4231a405698124041c7fb58145a137448015531f334d3fe235a",
+     "committed_block": 4200000,
+     "event": 3
+    },
+    "last_result": {
+     "round": 2973,
+     "kind": "exam",
+     "miner": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
+     "set": "exam",
+     "full": true,
+     "ok": true,
+     "finished_at": 1798458300,
+     "pack": "a532ef3d433f135510844731a54185bf7c140421896504a1324f7a5289352a2b",
+     "committed_block": 4199000,
+     "event": 0,
+     "tracks": {
+      "T1": 124,
+      "T2": -2,
+      "T3": null,
+      "T4": -1000000
+     }
+    },
+    "settled": {
+     "round": 2972,
+     "record_sha256": "9c1d26eaef3d4f97348ce4ea895d7676ab2bb2622cf5477f0852e9ff684e540f",
+     "scores_sha256": "0b019bf009bf104a7ea60fc1a0c660a338c92fbd3da4ac37718671791e8b4083"
+    }
+   }
+  }
+ ],
+ "conflict_replies": [
+  {
+   "reply": {
+    "error": "settled hashes for this week already reported",
+    "code": "settled-reported",
+    "round": 2972
+   },
+   "acted_on": [
+    "settled-reported",
+    2972
+   ]
+  },
+  {
+   "reply": {
+    "error": "round must be in the window",
+    "code": "round-window",
+    "round": 2970
+   },
+   "acted_on": [
+    "round-window",
+    2970
+   ]
+  },
+  {
+   "reply": {
+    "error": "last_result.round is not the week of its pack's block",
+    "code": "result-week",
+    "round": 2972
+   },
+   "acted_on": [
+    "result-week",
+    2972
+   ]
+  },
+  {
+   "reply": {
+    "error": "x",
+    "code": "result-week",
+    "round": "2972"
+   },
+   "acted_on": null
+  },
+  {
+   "reply": {
+    "error": "x",
+    "code": "result_week",
+    "round": 2972
+   },
+   "acted_on": null
+  },
+  {
+   "reply": {
+    "error": "ts is more than 120 s from the API's clock"
+   },
+   "acted_on": null
+  },
+  {
+   "reply": {
+    "error": "x",
+    "code": "settled",
+    "round": 2972
+   },
+   "acted_on": null
+  },
+  {
+   "reply": {
+    "error": "x",
+    "code": "settled-reported",
+    "round": "2972"
+   },
+   "acted_on": null
+  },
+  {
+   "reply": {
+    "error": "x",
+    "code": "settled-reported",
+    "round": -1
+   },
+   "acted_on": null
+  },
+  {
+   "reply": {
+    "error": "x",
+    "code": "settled-reported",
+    "round": true
+   },
+   "acted_on": null
+  },
+  {
+   "reply": [
+    "settled-reported",
+    2972
+   ],
+   "acted_on": null
+  }
+ ],
+ "version_1_still_valid": {
+  "v": 1,
+  "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+  "ts": 1798459200,
+  "round": 20797,
+  "state": "idle",
+  "version": "0.2.4"
+ }
+}

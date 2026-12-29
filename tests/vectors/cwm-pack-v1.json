@@ -1,0 +1,73 @@
+{
+ "format": "cwm-pack-v1",
+ "about": "Test vectors for the pack commitment (docs/pack-commitment.md). The hotkeys are the public development keys Alice and Bob.",
+ "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+ "files": [
+  [
+   "weights/model.safetensors",
+   "9a129038d9a00aed0cf6a7ea059ca50a813449061ab87848cf1a13eafdf33b2c",
+   7
+  ],
+  [
+   "config.json",
+   "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   2
+  ]
+ ],
+ "canonical": "[[\"config.json\",\"44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a\",2],[\"weights/model.safetensors\",\"9a129038d9a00aed0cf6a7ea059ca50a813449061ab87848cf1a13eafdf33b2c\",7]]\n",
+ "pack_digest": "5b953d83bf72fc9422e30fa8648a50e8acec4172312767eb5f73a7e9a6f9148f",
+ "binding": "cd428f00f7a88f06650caf29752222a4",
+ "commitment": "cwm-pack-v1:example/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+ "other_hotkey": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+ "other_binding": "e3800ea823a4c1c62dd9bc55d06ba833",
+ "refused": [
+  {
+   "text": "example/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+   "why": "no format prefix (a commit-v1 string)"
+  },
+  {
+   "text": "cwm-pack-v2:example/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+   "why": "another format"
+  },
+  {
+   "text": " cwm-pack-v1:example/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+   "why": "a leading space: nothing is stripped"
+  },
+  {
+   "text": "cwm-pack-v1:example/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4\n",
+   "why": "a trailing newline: nothing is stripped"
+  },
+  {
+   "text": "cwm-pack-v1:example/cwm-pack@0123456789abcdef0123456789abcdef01234567:CD428F00F7A88F06650CAF29752222A4",
+   "why": "upper-case hex"
+  },
+  {
+   "text": "cwm-pack-v1:example/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a",
+   "why": "a binding of 31 hex digits"
+  },
+  {
+   "text": "cwm-pack-v1:example/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a40",
+   "why": "a binding of 33 hex digits"
+  },
+  {
+   "text": "cwm-pack-v1:example/cwm-pack@012456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+   "why": "a revision of 39 hex digits"
+  },
+  {
+   "text": "cwm-pack-v1:example--x/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+   "why": "a repo id with --"
+  },
+  {
+   "text": "cwm-pack-v1:example/cwm.pack.git@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+   "why": "a repo id ending .git"
+  },
+  {
+   "text": "cwm-pack-v1:example/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+   "why": "over 128 bytes"
+  },
+  {
+   "text": "cwm-pack-v1:ex\u00e4mple/cwm-pack@0123456789abcdef0123456789abcdef01234567:cd428f00f7a88f06650caf29752222a4",
+   "why": "not ASCII"
+  }
+ ]
+}

@@ -1,0 +1,1240 @@
+{
+ "caps": {
+  "confirm": 65536,
+  "exam": 65536,
+  "notice": 1024,
+  "supersede": 4096
+ },
+ "file_names": {
+  "confirm": "pool-confirm-30.json",
+  "exam": "exam-30.json",
+  "notice": "supersede-notice-30.json",
+  "supersede": "supersede-30.json"
+ },
+ "notice_prefix": {
+  "pool_lists": [
+   {
+    "from_week": 10,
+    "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "supersedes": null,
+    "to_week": 61
+   },
+   {
+    "from_week": 20,
+    "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "supersedes": {
+     "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+    },
+    "to_week": 71
+   },
+   {
+    "from_week": 30,
+    "list_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "supersedes": {
+     "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+     "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+    },
+    "to_week": 81
+   },
+   {
+    "from_week": 82,
+    "list_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "supersedes": null,
+    "to_week": 133
+   }
+  ],
+  "remarks": {
+   "20": "invoera-pool-lists/1 4f539729d1201289b54914b2a3d2c2877ab7b4c5a9c8512c70d3aaf346344aaf",
+   "30": "invoera-pool-lists/1 0d1d079ced51f454a3cb6eccaac5c1dd8ddd795b84c36e699ade04620f60ee5a"
+  },
+  "whole_sha256": {
+   "2": "4f539729d1201289b54914b2a3d2c2877ab7b4c5a9c8512c70d3aaf346344aaf",
+   "3": "0d1d079ced51f454a3cb6eccaac5c1dd8ddd795b84c36e699ade04620f60ee5a",
+   "4": "98bdef3444fa3f385302f0645462ff030ebb20c7240c9d7b2ad84e4e0062f9e9"
+  }
+ },
+ "pool_lists": [
+  {
+   "from_week": 10,
+   "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "supersedes": null,
+   "to_week": 61
+  },
+  {
+   "from_week": 30,
+   "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "supersedes": {
+    "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "record_sha256": "a8abcfc1479aab8ea85a745adf435b8e45c569b9ed793614edc032f6f2818f52"
+   },
+   "to_week": 81
+  }
+ ],
+ "pool_lists_sha256": "13de6fbf1c3b45abaa8a0afcb15754a433b5bf0730cd89082124bdde6437b421",
+ "pool_lists_vectors": {
+  "edge": {
+   "in_force": {
+    "112": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "113": null,
+    "60": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "61": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "62": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+   },
+   "value": [
+    {
+     "from_week": 10,
+     "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "supersedes": null,
+     "to_week": 61
+    },
+    {
+     "from_week": 61,
+     "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+     "supersedes": {
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+     },
+     "to_week": 112
+    }
+   ]
+  },
+  "in_force": {
+   "10": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "133": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+   "134": null,
+   "19": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "20": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "29": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "30": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "61": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "71": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "81": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "82": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+   "9": null
+  },
+  "refused": [
+   {
+    "message": "pool_lists must be null or a list of 1 to 64 entries",
+    "value": {
+     "from_week": 10
+    }
+   },
+   {
+    "message": "pool_lists must be null or a list of 1 to 64 entries",
+    "value": []
+   },
+   {
+    "message": "pool_lists must be null or a list of 1 to 64 entries",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 62,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 113
+     },
+     {
+      "from_week": 114,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 165
+     },
+     {
+      "from_week": 166,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 217
+     },
+     {
+      "from_week": 218,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 269
+     },
+     {
+      "from_week": 270,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 321
+     },
+     {
+      "from_week": 322,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 373
+     },
+     {
+      "from_week": 374,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 425
+     },
+     {
+      "from_week": 426,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 477
+     },
+     {
+      "from_week": 478,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 529
+     },
+     {
+      "from_week": 530,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 581
+     },
+     {
+      "from_week": 582,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 633
+     },
+     {
+      "from_week": 634,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 685
+     },
+     {
+      "from_week": 686,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 737
+     },
+     {
+      "from_week": 738,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 789
+     },
+     {
+      "from_week": 790,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 841
+     },
+     {
+      "from_week": 842,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 893
+     },
+     {
+      "from_week": 894,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 945
+     },
+     {
+      "from_week": 946,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 997
+     },
+     {
+      "from_week": 998,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1049
+     },
+     {
+      "from_week": 1050,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1101
+     },
+     {
+      "from_week": 1102,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1153
+     },
+     {
+      "from_week": 1154,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1205
+     },
+     {
+      "from_week": 1206,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1257
+     },
+     {
+      "from_week": 1258,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1309
+     },
+     {
+      "from_week": 1310,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1361
+     },
+     {
+      "from_week": 1362,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1413
+     },
+     {
+      "from_week": 1414,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1465
+     },
+     {
+      "from_week": 1466,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1517
+     },
+     {
+      "from_week": 1518,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1569
+     },
+     {
+      "from_week": 1570,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1621
+     },
+     {
+      "from_week": 1622,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1673
+     },
+     {
+      "from_week": 1674,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1725
+     },
+     {
+      "from_week": 1726,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1777
+     },
+     {
+      "from_week": 1778,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1829
+     },
+     {
+      "from_week": 1830,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1881
+     },
+     {
+      "from_week": 1882,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1933
+     },
+     {
+      "from_week": 1934,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1985
+     },
+     {
+      "from_week": 1986,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2037
+     },
+     {
+      "from_week": 2038,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2089
+     },
+     {
+      "from_week": 2090,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2141
+     },
+     {
+      "from_week": 2142,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2193
+     },
+     {
+      "from_week": 2194,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2245
+     },
+     {
+      "from_week": 2246,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2297
+     },
+     {
+      "from_week": 2298,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2349
+     },
+     {
+      "from_week": 2350,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2401
+     },
+     {
+      "from_week": 2402,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2453
+     },
+     {
+      "from_week": 2454,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2505
+     },
+     {
+      "from_week": 2506,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2557
+     },
+     {
+      "from_week": 2558,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2609
+     },
+     {
+      "from_week": 2610,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2661
+     },
+     {
+      "from_week": 2662,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2713
+     },
+     {
+      "from_week": 2714,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2765
+     },
+     {
+      "from_week": 2766,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2817
+     },
+     {
+      "from_week": 2818,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2869
+     },
+     {
+      "from_week": 2870,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2921
+     },
+     {
+      "from_week": 2922,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 2973
+     },
+     {
+      "from_week": 2974,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 3025
+     },
+     {
+      "from_week": 3026,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 3077
+     },
+     {
+      "from_week": 3078,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 3129
+     },
+     {
+      "from_week": 3130,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 3181
+     },
+     {
+      "from_week": 3182,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 3233
+     },
+     {
+      "from_week": 3234,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 3285
+     },
+     {
+      "from_week": 3286,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 3337
+     },
+     {
+      "from_week": 3338,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 3389
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61,
+      "x": 1
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "to_week": 61
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": -1,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": true,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 1000000,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 1000051
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": "61"
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "supersedes": null,
+      "to_week": 61
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 20,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "to_week": 71
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 20,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "to_week": 71
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 20,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999",
+       "x": null
+      },
+      "to_week": 71
+     }
+    ]
+   },
+   {
+    "message": "each pool_lists entry must be",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 20,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "record_sha256": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG"
+      },
+      "to_week": 71
+     }
+    ]
+   },
+   {
+    "message": "each pool list must commit 52 weeks",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 60
+     }
+    ]
+   },
+   {
+    "message": "each pool list must commit 52 weeks",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 62
+     }
+    ]
+   },
+   {
+    "message": "sorted by from_week",
+    "value": [
+     {
+      "from_week": 62,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": null,
+      "to_week": 113
+     },
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     }
+    ]
+   },
+   {
+    "message": "sorted by from_week",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 10,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+      },
+      "to_week": 61
+     }
+    ]
+   },
+   {
+    "message": "a list_sha256 is named by two pool_lists entries",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 62,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 113
+     }
+    ]
+   },
+   {
+    "message": "the pool list from week 61 supersedes nothing, so it must start after",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 61,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": null,
+      "to_week": 112
+     }
+    ]
+   },
+   {
+    "message": "the pool list from week 62 supersedes nothing",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 20,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+      },
+      "to_week": 71
+     },
+     {
+      "from_week": 62,
+      "list_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "supersedes": null,
+      "to_week": 113
+     }
+    ]
+   },
+   {
+    "message": "the pool list from week 20 supersedes a list no earlier entry names",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 20,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": {
+       "list_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+       "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+      },
+      "to_week": 71
+     }
+    ]
+   },
+   {
+    "message": "the pool list from week 70 must supersede the list in force",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 70,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+      },
+      "to_week": 121
+     }
+    ]
+   },
+   {
+    "message": "the pool list from week 70 must supersede the list in force",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 62,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": null,
+      "to_week": 113
+     },
+     {
+      "from_week": 70,
+      "list_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+      },
+      "to_week": 121
+     }
+    ]
+   },
+   {
+    "message": "the pool list from week 30 must supersede",
+    "value": [
+     {
+      "from_week": 10,
+      "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "supersedes": null,
+      "to_week": 61
+     },
+     {
+      "from_week": 20,
+      "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+      },
+      "to_week": 71
+     },
+     {
+      "from_week": 30,
+      "list_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "supersedes": {
+       "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+      },
+      "to_week": 81
+     }
+    ]
+   }
+  ],
+  "value": [
+   {
+    "from_week": 10,
+    "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "supersedes": null,
+    "to_week": 61
+   },
+   {
+    "from_week": 20,
+    "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "supersedes": {
+     "list_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+    },
+    "to_week": 71
+   },
+   {
+    "from_week": 30,
+    "list_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "supersedes": {
+     "list_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+     "record_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+    },
+    "to_week": 81
+   },
+   {
+    "from_week": 82,
+    "list_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "supersedes": null,
+    "to_week": 133
+   }
+  ]
+ },
+ "refused": [
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/2\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "format must be invoera-pool-exam/1"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":-1}\n",
+   "kind": "exam",
+   "message": "week must be an integer from 0"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":true}\n",
+   "kind": "exam",
+   "message": "week must be an integer from 0"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "list_sha256 must be a sha-256"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "list_sha256 must be a sha-256"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[],\"week\":30}\n",
+   "kind": "exam",
+   "message": "names at least one set"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"},{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "must be sorted, each label once"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "must be sorted, each label once"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":0,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "sets must be a list of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":400,\"label\":\"Exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "sets must be a list of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":400,\"kind\":\"exam\",\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "sets must be a list of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "sets must be a list of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"panel\":\"x\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "an exam record has exactly the keys"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"sets\":[{\"count\":400,\"label\":\"exam-a\",\"manifest_sha256\":\"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"},{\"count\":1200,\"label\":\"exam-b\",\"manifest_sha256\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}],\"week\":30}\n",
+   "kind": "exam",
+   "message": "an exam record has exactly the keys"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-exam/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "format must be invoera-pool-confirm/1"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":1000000}\n",
+   "kind": "confirm",
+   "message": "week must be an integer from 0"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "list_sha256 must be a sha-256"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "closing_block must be {number, hash}"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "closing_block must be {number, hash}"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":-1},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "closing_block must be {number, hash}"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":\"4200000\"},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "closing_block must be {number, hash}"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000,\"time\":0},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "closing_block must be {number, hash}"
+  },
+  {
+   "bytes": "{\"closing_block\":null,\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "closing_block must be {number, hash}"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "names at least one set"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":1048577,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "sets must be a list of"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"},{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "must be sorted, each label once"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "a pool confirmation record has exactly the keys"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "a pool confirmation record has exactly the keys"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"Finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "network must be a network's name"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"ws://127.0.0.1:9944\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "network must be a network's name"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":65536,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "netuid must be a subnet id, 0 to 65535"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":true,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "netuid must be a subnet id"
+  },
+  {
+   "bytes": "{\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":\"7\",\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "netuid must be a subnet id"
+  },
+  {
+   "bytes": "{\"block\":4200000,\"closing_block\":{\"hash\":\"0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"number\":4200000},\"format\":\"invoera-pool-confirm/1\",\"list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"netuid\":7,\"network\":\"finney\",\"sets\":[{\"count\":800,\"label\":\"w30-confirm-a0\",\"manifest_sha256\":\"1111111111111111111111111111111111111111111111111111111111111111\"},{\"count\":800,\"label\":\"w30-confirm-a2\",\"manifest_sha256\":\"2222222222222222222222222222222222222222222222222222222222222222\"}],\"week\":30}\n",
+   "kind": "confirm",
+   "message": "a pool confirmation record has exactly the keys"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-exam/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"method\"}\n",
+   "kind": "supersede",
+   "message": "format must be invoera-pool-supersede/1"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"method\"}\n",
+   "kind": "supersede",
+   "message": "replaces a list by another"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"method\"}\n",
+   "kind": "supersede",
+   "message": "must be sha-256"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"method\"}\n",
+   "kind": "supersede",
+   "message": "must be sha-256"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":1000000,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"method\"}\n",
+   "kind": "supersede",
+   "message": "from_week must be a week number"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":\"30\",\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"method\"}\n",
+   "kind": "supersede",
+   "message": "from_week must be a week number"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"\"}\n",
+   "kind": "supersede",
+   "message": "reason must be one of ['defect', 'exposure', 'method']"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"Method\"}\n",
+   "kind": "supersede",
+   "message": "reason must be one of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"method \"}\n",
+   "kind": "supersede",
+   "message": "reason must be one of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"the T3 rule changed\"}\n",
+   "kind": "supersede",
+   "message": "reason must be one of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":[\"method\"]}\n",
+   "kind": "supersede",
+   "message": "reason must be one of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":7}\n",
+   "kind": "supersede",
+   "message": "reason must be one of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":null}\n",
+   "kind": "supersede",
+   "message": "reason must be one of"
+  },
+  {
+   "bytes": "{\"format\":\"invoera-pool-supersede/1\",\"from_week\":30,\"new_list_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"old_list_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"reason\":\"method\",\"week\":30}\n",
+   "kind": "supersede",
+   "message": "a supersession record has exactly the keys"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":31,\"extrinsic_index\":7,\"format\":\"invoera-pool-supersede/1\",\"remark\":\"invoera-pool-lists/1 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "format must be invoera-pool-notice/1"
+  },
+  {
+   "bytes": "{\"block\":0,\"event_index\":31,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "block must be a block number from 1"
+  },
+  {
+   "bytes": "{\"block\":4294967296,\"event_index\":31,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "block must be a block number from 1"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":31,\"extrinsic_index\":-1,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "extrinsic_index and event_index must be indexes"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":4294967296,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "extrinsic_index and event_index must be indexes"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":1.0,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "extrinsic_index and event_index must be indexes"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":31,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1 CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC\"}\n",
+   "kind": "notice",
+   "message": "remark must be"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":31,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1 ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "remark must be"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":31,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "remark must be"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":31,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/2 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}\n",
+   "kind": "notice",
+   "message": "remark must be"
+  },
+  {
+   "bytes": "{\"block\":4100000,\"event_index\":31,\"extrinsic_index\":7,\"format\":\"invoera-pool-notice/1\",\"remark\":\"invoera-pool-lists/1 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\",\"week\":30}\n",
+   "kind": "notice",
+   "message": "a notice record has exactly the keys"
+  }
+ ],
+ "remark": "invoera-pool-lists/1 13de6fbf1c3b45abaa8a0afcb15754a433b5bf0730cd89082124bdde6437b421",
+ "sha256": {
+  "confirm": "3edcb18c227310d0e61b62b81cfd64b6300ad996fe1ab8e66bba6dff90b76b56",
+  "exam": "b0891629a56b418d6329b6ec71f922adff0216f29bcff4b7422d648b369c5851",
+  "notice": "6c52ed1667558514a87da9f73b95f902e3e52f2ea0b35922f45343d72f89ce8c",
+  "supersede": "a8abcfc1479aab8ea85a745adf435b8e45c569b9ed793614edc032f6f2818f52"
+ },
+ "week": 30
+}
